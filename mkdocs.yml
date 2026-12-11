@@ -1,7 +1,5 @@
 site_name: GrimoireLab 2.x Testing Guide
-# Set this to the address GitHub Pages gives the repository, for example
-# https://<user>.github.io/grimoirelab-2x-testing-guide/
-# site_url: https://<user>.github.io/grimoirelab-2x-testing-guide/
+site_url: https://mafesan.github.io/grimoirelab-2x-testing-guide/
 site_description: A practical guide to check out, test and review pull requests of the GrimoireLab 2.x components on your own machine
 copyright: Copyright &copy; 2026 The grimoirelab-2x-testing-guide contributors. GPL-3.0-or-later. Unofficial guide, not affiliated with CHAOSS.
 

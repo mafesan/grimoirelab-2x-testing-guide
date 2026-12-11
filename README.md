@@ -31,8 +31,33 @@ mkdocs build --strict # what the CI runs
 
 ## Publish on GitHub Pages
 
-In the repository settings, go to *Pages* and set *Source* to
-*GitHub Actions*. Every push to `main` builds and deploys the site.
+The site is deployed at
+<https://mafesan.github.io/grimoirelab-2x-testing-guide/>.
+
+The workflow `.github/workflows/docs.yml` builds the site with
+`mkdocs build --strict` on every push and pull request, and deploys it to
+GitHub Pages on every push to `main`. To publish your own copy (for example,
+from a fork):
+
+1. Create an empty public repository on GitHub (GitHub Pages on the free plan
+   needs a public repository).
+2. Push the guide to its `main` branch:
+
+    ```bash
+    git init -b main
+    git add .
+    git commit -s -m "Initial version of the guide"
+    git remote add origin git@github.com:<user>/grimoirelab-2x-testing-guide.git
+    git push -u origin main
+    ```
+
+3. In the repository, go to *Settings* > *Pages* > *Build and deployment* and
+   set *Source* to *GitHub Actions*. If the first run of the workflow failed
+   because Pages was not enabled yet, re-run it from *Actions* > *docs* >
+   *Re-run jobs*.
+4. After a couple of minutes the site is available at
+   `https://<user>.github.io/grimoirelab-2x-testing-guide/`. Set that address
+   as `site_url` in `mkdocs.yml`.
 
 ## Contributing
 
