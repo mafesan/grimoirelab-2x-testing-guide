@@ -1,0 +1,64 @@
+site_name: GrimoireLab 2.x Testing Guide
+# Set this to the address GitHub Pages gives the repository, for example
+# https://<user>.github.io/grimoirelab-2x-testing-guide/
+# site_url: https://<user>.github.io/grimoirelab-2x-testing-guide/
+site_description: A practical guide to check out, test and review pull requests of the GrimoireLab 2.x components on your own machine
+copyright: Copyright &copy; 2026 The grimoirelab-2x-testing-guide contributors. GPL-3.0-or-later. Unofficial guide, not affiliated with CHAOSS.
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - search.highlight
+  palette:
+    # Light by default; the toggle switches to dark
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Common workflow: workflow.md
+  - Services with Docker: services.md
+  - Components:
+      - toolkit: components/toolkit.md
+      - Perceval: components/perceval.md
+      - Chronicler: components/chronicler.md
+      - SortingHat: components/sortinghat.md
+      - grimoirelab-core: components/core.md
+  - Examples:
+      - examples/index.md
+      - Sandbox environment: examples/sandbox.md
+      - Fetch items with Perceval: examples/perceval-items.md
+      - Generate events with Chronicler: examples/chronicler-events.md
+      - Explore events with jq: examples/explore-events.md
+      - Compare a branch with main: examples/compare-branches.md
+      - Test a change in a dependent component: examples/cross-component.md
+      - Watch a real RQ worker: examples/rq-worker.md
+  - Troubleshooting: troubleshooting.md
+  - Git cheat sheet: git-cheatsheet.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+
+validation:
+  links:
+    anchors: warn
